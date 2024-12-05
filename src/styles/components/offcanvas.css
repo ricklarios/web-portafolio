@@ -1,7 +1,6 @@
 @import url('../../assets/static/_tokens.css');
 
 .offcanvas-component {
-
     max-width: 250px;
     background-color: rgba(0, 0, 0, 0.265);
     border-radius: 10px;    
@@ -12,8 +11,7 @@
     gap: 30px;
     /* box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); */
     color: var(--color-light);
-    z-index: 100;
-    
+    z-index: 100;    
 }
 .offcanvas-component .offcanvas-title {
     font-family: var(--font-secondary);
@@ -161,7 +159,7 @@
     }
 
     .offcanvas-component > .offcanvas-hook {
-        font-size: 1.2vw !important;
+        font-size: 1.5vw;
     }
     .offcanvas-component .offcanvas-title {
         font-size: 1.5vw;
@@ -205,7 +203,4 @@
     }
 }
 
-@media (max-width: 768px) {
-    
-}
 

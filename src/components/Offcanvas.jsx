@@ -104,7 +104,7 @@ function OffcanvasComponent() {
   return (
     <div className="offcanvas-component">
       <div>
-        <p className="offcanvas-hook text-center lh-sm w-100 fs-6 p-0 m-0">
+        <p className="offcanvas-hook text-center lh-sm w-100 p-0 m-0">
           Try this functionality!!
         </p>
         <h1 className="offcanvas-title text-center">

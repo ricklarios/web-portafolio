@@ -24,9 +24,9 @@ const DelayCalculator = () => {
             {texts.projects.delayCalculator.description}
           </div>
         </div>
-        <div className="d-flex flex-column mb-3 justify-content-between gap-2">
-          <div className="stack-title">STACK:</div>
-          <div className="stack-description">
+        <div className="d-flex flex-column mb-3 justify-content-between align-self-start gap-2">
+          <div className="stack-title align-self-start">STACK:</div>
+          <div className="stack-description align-self-start">
             {texts.projects.delayCalculator.stack}
           </div>
           <div className="overflow-hidden align-self-center d-flex flex-row align-items-center gap-3">

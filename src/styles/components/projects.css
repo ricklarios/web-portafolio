@@ -3,7 +3,7 @@
 .projects {
     scroll-margin-top: 10vw;
     width: 100%;
-    max-width: 1400px;
+    max-width: 2000px;
 }
 .projects h1 {
     margin-bottom: 5vh;
@@ -17,10 +17,10 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 30vw;
+    width: 40vw;
     max-width: 450px;
     min-width: 300px;
-    height: 30vw;
+    height: 40vw;
     max-height: 450px;
     min-height: 300px;
     cursor: url('../../assets/images/target-icon2.png'), pointer;
@@ -73,7 +73,7 @@
 
 .projects-container * .content-container .description {
     font-family: var(--font-primary);
-    font-size: clamp(0.5rem, 1vw, 1rem);
+    font-size: clamp(0.5rem, 1vw, 0.8rem);
     font-weight: 300;
 }
 
@@ -84,7 +84,7 @@
 }
 .projects-container * .content-container .stack-description {
     font-family: var(--font-primary);
-    font-size: clamp(0.5rem, 1vw, 1rem);
+    font-size: clamp(0.5rem, 1vw, 0.8rem);
     font-weight: 300;
 }
 .projects-container * .content-container .employer-logo {

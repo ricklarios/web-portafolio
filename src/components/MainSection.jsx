@@ -68,7 +68,7 @@ const MainSection = ({ refs }) => {
       <div
         onMouseEnter={() => setScale(1.2)}
         onMouseLeave={() => setScale(1.1)}
-        className="contact-offcanvas w-100 d-flex flex-row-reverse justify-content-between align-items-center flex-wrap m-5 px-5"
+        className="contact-offcanvas w-100 d-flex flex-row-reverse justify-content-between align-items-start flex-wrap m-5 px-5"
       >
         <OffcanvasComponent />
         <Contact ref={refs.contactRef} handleAlert={handleAlert} />

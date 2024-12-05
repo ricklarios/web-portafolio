@@ -3,6 +3,7 @@ import "../styles/components/projects.css";
 import Mediaset from "./Projects/Mediaset";
 import Worksut from "./Projects/Worksut";
 import DelayCalculator from "./Projects/DelayCalculator";
+import Airboss from "./Projects/Airboss";
 
 const Projects = forwardRef((props, ref) => {
   return (
@@ -12,7 +13,7 @@ const Projects = forwardRef((props, ref) => {
         <Mediaset />
         <Worksut />
         <DelayCalculator />
-        <DelayCalculator />
+        <Airboss />
       </div>
     </div>
   );
