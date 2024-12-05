@@ -40,20 +40,26 @@ const texts = {
         mediaset: {
             title: "Mediaset España Projects",
             description: "The HbbTV department at Mediaset España develops a wide range of interactive applications for Smart TVs on this platform. Projects include MiTele, Canal Digital, LovesTV integration, weather forecast services, and sign language overlays for broadcast content. Additionally, the team has created internal tools and web apps for automating advertising content uploads, manage stream events, video file conversion, and more.",
-            stack: "HTML, CSS, JavaScript, React, Node.js, Express, SQL Server, AWS, Docker, Jenkins, Passport SAML2, Git, Jira",
+            stack: "HTML, CSS, JavaScript, React, Node.js, Express, SQL Server, AWS, Docker, Jenkins, Passport SAML2, Git, Jira.",
             link: "https://www.mediaset.es/comunicacion/digital/20241115/mediaset-hbbtv-awards-contextu-ads-publiespana_18_014021974.html"
         },
         worksut: {
             title: "WORKSUT",
             description: "Worksut is a web and iOS mobile app designed to connect companies with job seekers, using a more advanced matching algorithm than traditional applications. The development team consisted of young professionals working with the Scrum methodology. I contributed to the frontend development of the web version and received training in iOS app development using Swift. Unfortunately, the project was never launched.",
-            stack: "HTML, CSS, Typescript, React, Styled Components, iOS Swift, Azure",
+            stack: "HTML, CSS, Typescript, React, Styled Components, iOS Swift, Azure.",
             link: "https://linkproyecto2.com"
         },
         delayCalculator: {
             title: "Delay Calculator for Audio",
-            description: "Every programmer builds a calculator during their learning journey. I did too, but I designed mine specifically for iOS devices, added functionality tailored to sound engineers, published it on the Apple Store, and created a website to document it. **Delay Calculator for Audio** allows users to select the ambient temperature and calculate time and distance conversions based on the speed of sound in air.",
-            stack: "HTML, CSS, Typescript, React, Styled Components, iOS Swift",
+            description: "Every programmer builds a calculator during their learning journey. I did too, but I designed mine specifically for iOS devices, added functionality tailored to sound engineers, published it on the Apple Store, and created a website to document it. Delay Calculator for Audio allows users to select the ambient temperature and calculate time and distance conversions based on the speed of sound in air.",
+            stack: "HTML, CSS, Typescript, React, Styled Components, iOS Swift.",
             link: "https://www.delaycalculator.es/"
+        },
+        airboss: {
+            title: "Airboss web app",
+            description: "Airboss is a web app designed as a flight planner, similar to other popular tools in the market. It was built using the Amadeus API, a global leader in airline ticket management. Airboss allowed users to search for flights, book tickets, make payments, receive tickets, and get activity and sightseeing suggestions based on their input. User information, along with their reservations and search history, was managed in a database. \nDespite its features, Airboss is not a commercial application but a programming project developed by a team of three as part of our full- stack developer training.",
+            stack: "HTML, CSS, React, MySQL, Node, Express, Amadeus API REST, JWT, Google login.",
+            link: "../src/assets/videos/Demo AIRBOSS.mp4"
         }
     },
     footer: {
