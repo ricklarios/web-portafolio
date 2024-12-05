@@ -6,11 +6,12 @@ import DelayCalculator from "./Projects/DelayCalculator";
 
 const Projects = forwardRef((props, ref) => {
   return (
-    <div ref={ref} className="projects">
+    <div ref={ref} className="projects p-5">
       <h1>My Projects</h1>
       <div className="projects-container d-flex flex-wrap justify-content-center gap-3">
         <Mediaset />
         <Worksut />
+        <DelayCalculator />
         <DelayCalculator />
       </div>
     </div>

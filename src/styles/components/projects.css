@@ -7,13 +7,12 @@
 }
 .projects h1 {
     margin-bottom: 5vh;
-    margin-left: 5vw;
 }
 .projects .main-container {
     overflow: hidden;
 }
 
-.projects-container > * {
+.projects-container > div {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -30,6 +29,7 @@
     background-position: center;
     transition: all 0.2s;
     position: relative;
+    border: 1px solid var(--color-blue-dark);
 }
 
 .projects-container > *:hover {

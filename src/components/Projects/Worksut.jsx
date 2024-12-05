@@ -1,6 +1,5 @@
-import React, { useState } from "react";
+import React from "react";
 import worksutBg from "../../assets/images/worksut_bg.png";
-import "../../styles/components/projects/mediaset.css";
 import texts from "../../utils/data";
 
 const Worksut = () => {

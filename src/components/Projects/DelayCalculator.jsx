@@ -1,6 +1,5 @@
-import React, { useState } from "react";
+import React from "react";
 import delayCalculatorBg from "../../assets/images/delay-calculator.png";
-import "../../styles/components/projects/mediaset.css";
 import texts from "../../utils/data";
 
 const DelayCalculator = () => {

@@ -1,7 +1,6 @@
-import React, { useState } from "react";
+import React from "react";
 import mediasetBg from "../../assets/images/mediaset-bg.png";
 import epamLogo from "../../assets/images/epam_logo.png";
-import "../../styles/components/projects/mediaset.css";
 import texts from "../../utils/data";
 
 const Mediaset = () => {
@@ -16,7 +15,6 @@ const Mediaset = () => {
       }}
       onClick={handleClick}
     >
-      <div className="mediaset-project"></div>
       <span className="content-container">
         <div>
           <div className="title text-center">
