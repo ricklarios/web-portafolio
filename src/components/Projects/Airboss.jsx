@@ -26,7 +26,7 @@ const Airboss = () => {
             {texts.projects.airboss.description}
           </div>
         </div>
-        <div className="d-flex flex-column mb-3 justify-content-between align-items-start gap-2">
+        <div className="d-flex flex-column mb-3 justify-content-between align-items-start gap-2 w-100">
           <div className="stack-title ">STACK:</div>
           <div className="stack-description ">
             {texts.projects.airboss.stack}

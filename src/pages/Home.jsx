@@ -37,7 +37,16 @@ const Home = () => {
           contactRef,
         }}
       />
-      <Footer />
+      <Footer
+        scrollToSection={scrollToSection}
+        refs={{
+          aboutRef,
+          projectsRef,
+          experienceRef,
+          educationRef,
+          contactRef,
+        }}
+      />
     </div>
   );
 };
