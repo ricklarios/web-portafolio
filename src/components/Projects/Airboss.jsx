@@ -1,6 +1,6 @@
 import React from "react";
 import airbossBg from "../../assets/images/airboss-bg.png";
-import videoFile from "../../assets/videos/demo-airboss.mp4";
+import videoFile from "../../assets/videos/demo-airboss.m4v";
 import hackaboss from "../../assets/images/hackaboss.png";
 import texts from "../../utils/data";
 
