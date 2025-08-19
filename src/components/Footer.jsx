@@ -17,10 +17,14 @@ const Footer = ({ scrollToSection, refs }) => {
             </button>
           </li>
           <li>
-            <button href="/privacyPolicy">Privacy Policy</button>
+            <button onClick={() => (window.location.href = "/privacyPolicy")}>
+              Privacy Policy
+            </button>
           </li>
           <li>
-            <button href="/legalNotice">Legal Notice</button>
+            <button onClick={() => (window.location.href = "/legalNotice")}>
+              Legal Notice
+            </button>
           </li>
         </ul>
         <p>&copy; {texts.footer.copyrigth}</p>
