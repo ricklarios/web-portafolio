@@ -2,6 +2,8 @@ import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import Callback from "./pages/Callback";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import LegalNotice from "./pages/LegalNotice";
 import "./styles/App.css";
 import { createContext, useEffect, useState } from "react";
 
@@ -57,6 +59,8 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/callback" element={<Callback />} />
+            <Route path="/privacyPolicy" element={<PrivacyPolicy />} />
+            <Route path="/legalNotice" element={<LegalNotice />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </TrackUrisProvider>

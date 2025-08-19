@@ -7,37 +7,20 @@ const Footer = ({ scrollToSection, refs }) => {
       <div className="footer-content">
         <ul className="footer-links">
           <li>
-            <button
-              style={{
-                background: "none",
-                border: "none",
-                color: "inherit",
-                padding: 0,
-                font: "inherit",
-                cursor: "pointer",
-              }}
-              onClick={() => scrollToSection(refs.aboutRef)}
-            >
+            <button onClick={() => scrollToSection(refs.aboutRef)}>
               About
             </button>
           </li>
           <li>
-            <button
-              style={{
-                background: "none",
-                border: "none",
-                color: "inherit",
-                padding: 0,
-                font: "inherit",
-                cursor: "pointer",
-              }}
-              onClick={() => scrollToSection(refs.contactRef)}
-            >
+            <button onClick={() => scrollToSection(refs.contactRef)}>
               Contact
             </button>
           </li>
           <li>
-            <a href="/privacy">Privacy Policy</a>
+            <button href="/privacyPolicy">Privacy Policy</button>
+          </li>
+          <li>
+            <button href="/legalNotice">Legal Notice</button>
           </li>
         </ul>
         <p>&copy; {texts.footer.copyrigth}</p>
